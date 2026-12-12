@@ -1,0 +1,25 @@
+"workshopitem"
+{
+	"appid"			"2868840"
+	// 0 creates a new Workshop item. After the first upload, put the id SteamCMD prints here so later uploads update it.
+	"publishedfileid"	"0"
+	"contentfolder"		"${REPO}/dist/TheSquad"
+	"previewfile"		"${REPO}/preview.jpg"
+	// 0 public, 1 friends only, 2 private, 3 unlisted.
+	"visibility"		"2"
+	"title"			"The Squad"
+	"description"		"A new character: all of the others at once.
+
+[list]
+[*][b]443 max HP[/b]: everyone's health added together.
+[*][b]A 62-card starting deck[/b]: every character's starting deck in one.
+[*][b]All six starting relics.[/b]
+[*][b]Card rewards, relics and potions from every character's pool.[/b]
+[/list]
+In combat the whole squad stands in a huddle and they all attack together.
+
+It is not balanced. Multiplayer is untested; everyone in the run would need the mod.
+
+No dependencies. Built for game version 0.115.0."
+	"changenote"		"First release."
+}

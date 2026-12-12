@@ -1,0 +1,12 @@
+{
+  "id": "TheSquad",
+  "name": "The Squad",
+  "author": "Arthur Thiele",
+  "description": "A new character who is every other character at once, standing in a huddle: summed max HP, every starting deck, every starting relic, and card rewards from everyone's pool.",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true,
+  "min_game_version": "0.115.0"
+}
