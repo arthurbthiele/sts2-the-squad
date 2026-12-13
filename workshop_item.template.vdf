@@ -7,7 +7,7 @@
 	"contentfolder"		"${REPO}/dist/TheSquad"
 	"previewfile"		"${REPO}/preview.jpg"
 	// 0 public, 1 friends only, 2 private, 3 unlisted.
-	"visibility"		"2"
+	"visibility"		"0"
 	"title"			"The Squad"
 	"description"		"A new character: all of the others at once.
 

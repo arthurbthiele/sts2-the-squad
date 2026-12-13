@@ -18,7 +18,7 @@ It is not balanced. The deck is enormous and unfocused, and the health pool most
 
 ## Installing
 
-Subscribe on the Steam Workshop, or install by hand:
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855276832), or install by hand:
 
 1. Download `TheSquad.zip` from the releases page and unzip it.
 2. Put the `TheSquad` folder in a `mods` folder next to the game's executable.
