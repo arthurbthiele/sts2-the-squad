@@ -1,8 +1,9 @@
 "workshopitem"
 {
 	"appid"			"2868840"
-	// 0 creates a new Workshop item. After the first upload, put the id SteamCMD prints here so later uploads update it.
-	"publishedfileid"	"0"
+	// https://steamcommunity.com/sharedfiles/filedetails/?id=3855276832
+	// Uploads update this item; 0 would create a new one.
+	"publishedfileid"	"3855276832"
 	"contentfolder"		"${REPO}/dist/TheSquad"
 	"previewfile"		"${REPO}/preview.jpg"
 	// 0 public, 1 friends only, 2 private, 3 unlisted.
