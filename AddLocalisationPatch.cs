@@ -11,6 +11,8 @@ public static class AddLocalisationPatch
 {
     private const string CHARACTERS_TABLE = "characters";
 
+    private const string ANCIENTS_TABLE = "ancients";
+
     private static readonly Dictionary<string, string> OWN_CHARACTER_TEXT = new()
     {
         ["title"] = Squad.TITLE,
@@ -33,6 +35,7 @@ public static class AddLocalisationPatch
 
         foreach (var key in __result.Keys.ToList())
         {
+            if (key.StartsWith(ArchitectDialoguePatch.TALK_KEY_PREFIX)) continue;
             var keyForSquad = ReplaceKeySegment(key, Squad.BodyDonorEntry, Squad.OwnEntry);
             if (keyForSquad == key) continue;
             textToAdd[keyForSquad] = __result.GetRawText(key);
@@ -43,6 +46,14 @@ public static class AddLocalisationPatch
             foreach (var (keySuffix, text) in OWN_CHARACTER_TEXT)
             {
                 textToAdd[$"{Squad.OwnEntry}.{keySuffix}"] = text;
+            }
+        }
+
+        if (name == ANCIENTS_TABLE)
+        {
+            foreach (var (key, text) in ArchitectDialoguePatch.Text)
+            {
+                textToAdd[key] = text;
             }
         }
 

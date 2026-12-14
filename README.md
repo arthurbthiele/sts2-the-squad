@@ -30,7 +30,7 @@ Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedet
 
 - **Modded saves are separate.** The game keeps a separate profile for modded play, so your normal progress isn't touched.
 - **Ascension starts at 0**, as for any new character. To skip ahead, open the game's console and run `unlock ascensions`.
-- **Multiplayer is untested.** Everyone in the run would need the mod.
+- **Multiplayer works.** Everyone in the run needs the mod.
 - **Finish runs before removing the mod.** A saved run as the Squad can't be continued without it.
 - **Game updates may break it.** It was built against game version 0.115.0.
 

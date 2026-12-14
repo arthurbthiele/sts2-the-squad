@@ -59,6 +59,16 @@ public static class Huddle
         }
     }
 
+    public static IEnumerable<(CharacterModel Character, NCreatureVisuals Visuals)> FindBodies(NCreature creatureNode)
+    {
+        yield return (Squad.BodyDonor, creatureNode.Visuals);
+
+        foreach (var memberVisuals in creatureNode.Visuals.GetChildren().OfType<NCreatureVisuals>())
+        {
+            if (CHARACTER_BY_MEMBER_VISUALS.TryGetValue(memberVisuals, out var member)) yield return (member, memberVisuals);
+        }
+    }
+
     // Members alternate left and right of the donor, each pair further out than the last.
     private static float GetHorizontalOffsetPx(int memberIndex)
     {
